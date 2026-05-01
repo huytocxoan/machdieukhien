@@ -1,0 +1,18 @@
+Change Component Description : Designator=U1 Old Description=LM2596DSADJG Switching Regulator 3A Adjustable, 1.23 to 37 V, 5-Pin D2PAK New Description=LM2596DSADJG Switching Regulator 3A Adjustable, 1.23 to 37 V, 5-Pin D2PAK | ON Semiconductor LM2596DSADJG
+Added Pin To Net: NetName=+5V Pin=C2-1
+Added Pin To Net: NetName=+5V Pin=D2-A
+Added Pin To Net: NetName=+5V Pin=L1-2
+Added Pin To Net: NetName=+5V Pin=TP1-1
+Added Pin To Net: NetName=+5V Pin=U1-4
+Change Net Name : Old Net Name=+5V New Net Name=VCC5V
+Added Member To Class: ClassName=U_OUTPUT Member=Component LED Header 2
+Added Member To Class: ClassName=U_OUTPUT Member=Component LL Header 2
+Added Member To Class: ClassName=U_OUTPUT Member=Component Q6 IRLML6402
+Added Member To Class: ClassName=U_OUTPUT Member=Component R26 10K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R27 1K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R28 1K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R29 10K
+Added Member To Class: ClassName=U_OUTPUT Member=Component T6 C1815
+Added Room: Name=U_CPU
+Added Room: Name=U_OUTPUT
+Added Room: Name=U_POWER

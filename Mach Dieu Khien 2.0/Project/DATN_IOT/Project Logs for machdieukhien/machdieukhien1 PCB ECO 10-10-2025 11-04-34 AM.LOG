@@ -1,0 +1,30 @@
+Added Component: Designator=J2(JP1X6M-P2.54-TH)
+Added Pin To Net: NetName=VCC5V Pin=J2-1
+Added Pin To Net: NetName=GND Pin=J2-2
+Added Pin To Net: NetName=#EN Pin=J2-3
+Added Pin To Net: NetName=U0RX Pin=J2-4
+Added Pin To Net: NetName=U0TX Pin=J2-5
+Added Pin To Net: NetName=IO0 Pin=J2-6
+Added Pin To Net: NetName=IO25 Pin=R19-1
+Added Pin To Net: NetName=NetR20_1 Pin=R20-1
+Added Net: Name=NetR20_1
+Added Member To Class: ClassName=U_OUTPUT Member=Component BOM2 XH1X2-P2.54-TH
+Added Member To Class: ClassName=U_CPU Member=Component J2 JP1X6-P2.54-TH
+Added Member To Class: ClassName=U_OUTPUT Member=Component LB2 Header 2
+Added Member To Class: ClassName=U_OUTPUT Member=Component Q2 IRLML6402
+Added Member To Class: ClassName=U_OUTPUT Member=Component Q4 IRLML6402
+Added Member To Class: ClassName=U_OUTPUT Member=Component R8 1K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R10 10K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R12 1K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R14 10K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R15 1K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R16 3K3
+Added Member To Class: ClassName=U_OUTPUT Member=Component R18 10K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R20 1K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R22 10K
+Added Member To Class: ClassName=U_OUTPUT Member=Component T4 C1815
+Added Member To Class: ClassName=U_OUTPUT Member=Component T5 C1815
+Added Member To Class: ClassName=U_OUTPUT Member=Component T6 C1815
+Added Room: Name=U_CPU
+Added Room: Name=U_OUTPUT
+Added Room: Name=VCCCB

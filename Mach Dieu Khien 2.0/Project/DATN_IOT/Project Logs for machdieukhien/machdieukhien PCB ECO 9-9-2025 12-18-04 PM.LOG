@@ -1,0 +1,153 @@
+Removed Pin From Net: NetName=GND Pin=U3-39_1
+Removed Pin From Net: NetName=GND Pin=U3-39_2
+Removed Pin From Net: NetName=GND Pin=U3-39_3
+Removed Pin From Net: NetName=GND Pin=U3-39_4
+Removed Pin From Net: NetName=GND Pin=U3-39_5
+Removed Pin From Net: NetName=GND Pin=U3-39_6
+Removed Pin From Net: NetName=GND Pin=U3-39_7
+Removed Pin From Net: NetName=GND Pin=U3-39_8
+Removed Pin From Net: NetName=GND Pin=U3-39_9
+Removed Pin From Net: NetName=GND Pin=U3-39_10
+Removed Pin From Net: NetName=GND Pin=U3-39_11
+Removed Pin From Net: NetName=GND Pin=U3-39_12
+Removed Pin From Net: NetName=GND Pin=U3-39_13
+Removed Pin From Net: NetName=GND Pin=U3-39_14
+Removed Pin From Net: NetName=GND Pin=U3-39_15
+Removed Pin From Net: NetName=GND Pin=U3-39_16
+Removed Pin From Net: NetName=GND Pin=U3-39_17
+Removed Pin From Net: NetName=GND Pin=U3-39_18
+Removed Pin From Net: NetName=GND Pin=U3-39_19
+Removed Pin From Net: NetName=GND Pin=U3-39_20
+Removed Pin From Net: NetName=GND Pin=U3-39_21
+Change Component Description : Designator=U1 Old Description=LM2596DSADJG Switching Regulator 3A Adjustable, 1.23 to 37 V, 5-Pin D2PAK New Description=LM2596DSADJG Switching Regulator 3A Adjustable, 1.23 to 37 V, 5-Pin D2PAK | ON Semiconductor LM2596DSADJG
+Added Component: Designator=R39(tro smd 0805)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "Dán"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH005236"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "Tr? 0805 5% 1R"; VariantName = "[No Variations]"
+Added Component: Designator=R40(tro smd 0805)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "Dán"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH005236"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "Tr? 0805 5% 1R"; VariantName = "[No Variations]"
+Added Component: Designator=S1(SW-SMD)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "Switch; 2 Leads"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "SPST-2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "24-Mar-1999"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=VCC3V3 Pin=R39-1
+Added Pin To Net: NetName=#EN Pin=R39-2
+Added Pin To Net: NetName=#EN Pin=R40-1
+Added Pin To Net: NetName=GND Pin=S1-2
+Added Pin To Net: NetName=NetR40_2 Pin=R40-2
+Added Pin To Net: NetName=NetR40_2 Pin=S1-1
+Added Net: Name=NetR40_2
+Added Member To Class: ClassName=U_OUTPUT Member=Component BOM1 XH1X2-P2.54-TH
+Added Member To Class: ClassName=U_OUTPUT Member=Component BOM2 XH1X2-P2.54-TH
+Added Member To Class: ClassName=U_OUTPUT Member=Component BOM3 XH1X2-P2.54-TH
+Added Member To Class: ClassName=U_OUTPUT Member=Component BOM4 XH1X2-P2.54-TH
+Added Member To Class: ClassName=U_OUTPUT Member=Component BOM5 XH1X2-P2.54-TH
+Added Member To Class: ClassName=U_OUTPUT Member=Component BOM6 XH1X2-P2.54-TH
+Added Member To Class: ClassName=VCCCB Member=Component C1 680uF/16V
+Added Member To Class: ClassName=VCCCB Member=Component C2 220uF/16V
+Added Member To Class: ClassName=VCCCB Member=Component C3 104
+Added Member To Class: ClassName=VCCCB Member=Component C4 104
+Added Member To Class: ClassName=U_CPU Member=Component C5 0.1µF
+Added Member To Class: ClassName=U_CPU Member=Component C6 1µF
+Added Member To Class: ClassName=U_CPU Member=Component C7 47 µF
+Added Member To Class: ClassName=U_CPU Member=Component C8 100nF
+Added Member To Class: ClassName=U_CPU Member=Component C9 100nF
+Added Member To Class: ClassName=U_CPU Member=Component CN1 XH1X2-P2.54-TH
+Added Member To Class: ClassName=VCCCB Member=Component D1 B340A
+Added Member To Class: ClassName=VCCCB Member=Component D2 B340A
+Added Member To Class: ClassName=U_OUTPUT Member=Component FAN XH1X2-P2.54-TH
+Added Member To Class: ClassName=VCCCB Member=Component J1 DC-043
+Added Member To Class: ClassName=U_CPU Member=Component J2 JP1X6-P2.54-TH
+Added Member To Class: ClassName=VCCCB Member=Component L1 10uH
+Added Member To Class: ClassName=U_OUTPUT Member=Component LB1 Header 2
+Added Member To Class: ClassName=U_OUTPUT Member=Component LB2 Header 2
+Added Member To Class: ClassName=U_OUTPUT Member=Component LB3 Header 2
+Added Member To Class: ClassName=U_OUTPUT Member=Component LB4 Header 2
+Added Member To Class: ClassName=U_OUTPUT Member=Component LB5 Header 2
+Added Member To Class: ClassName=U_OUTPUT Member=Component LB6 Header 2
+Added Member To Class: ClassName=VCCCB Member=Component LED1 LED SMD
+Added Member To Class: ClassName=U_CPU Member=Component LED2 LED SMD
+Added Member To Class: ClassName=U_OUTPUT Member=Component LF Header 2
+Added Member To Class: ClassName=U_OUTPUT Member=Component LIGHT XH1X2-P2.54-TH
+Added Member To Class: ClassName=U_OUTPUT Member=Component LL Header 2
+Added Member To Class: ClassName=U_OUTPUT Member=Component Q1 IRLML6402
+Added Member To Class: ClassName=U_OUTPUT Member=Component Q2 IRLML6402
+Added Member To Class: ClassName=U_OUTPUT Member=Component Q3 IRLML6402
+Added Member To Class: ClassName=U_OUTPUT Member=Component Q4 IRLML6402
+Added Member To Class: ClassName=U_OUTPUT Member=Component Q5 IRLML6402
+Added Member To Class: ClassName=U_OUTPUT Member=Component Q6 IRLML6402
+Added Member To Class: ClassName=U_OUTPUT Member=Component Q7 IRLML6402
+Added Member To Class: ClassName=U_OUTPUT Member=Component Q8 IRLML6402
+Added Member To Class: ClassName=VCCCB Member=Component R1 1k
+Added Member To Class: ClassName=U_CPU Member=Component R2 10k
+Added Member To Class: ClassName=U_CPU Member=Component R3 Res1
+Added Member To Class: ClassName=U_CPU Member=Component R4 10k
+Added Member To Class: ClassName=U_CPU Member=Component R5 Res1
+Added Member To Class: ClassName=U_OUTPUT Member=Component R6 10K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R7 10K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R8 1K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R9 1K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R10 1K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R11 1K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R12 10K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R13 10K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R14 10K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R15 1K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R16 1K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R17 10K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R18 10K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R19 10K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R20 1K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R21 1K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R22 1K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R23 1K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R24 10K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R25 10K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R26 10K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R27 1K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R28 1K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R29 10K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R30 10K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R31 10K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R32 1K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R33 1K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R34 1K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R35 1K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R36 10K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R37 10K
+Added Member To Class: ClassName=U_CPU Member=Component R38 1k
+Added Member To Class: ClassName=U_CPU Member=Component R39 12k
+Added Member To Class: ClassName=U_CPU Member=Component R40 470
+Added Member To Class: ClassName=U_CPU Member=Component S1 SW-PB
+Added Member To Class: ClassName=U_CPU Member=Component S2 SW-PB
+Added Member To Class: ClassName=U_OUTPUT Member=Component T1 C1815
+Added Member To Class: ClassName=U_OUTPUT Member=Component T2 C1815
+Added Member To Class: ClassName=U_OUTPUT Member=Component T3 C1815
+Added Member To Class: ClassName=U_OUTPUT Member=Component T4 C1815
+Added Member To Class: ClassName=U_OUTPUT Member=Component T5 C1815
+Added Member To Class: ClassName=U_OUTPUT Member=Component T6 C1815
+Added Member To Class: ClassName=U_OUTPUT Member=Component T7 C1815
+Added Member To Class: ClassName=U_OUTPUT Member=Component T8 C1815
+Added Member To Class: ClassName=U_CPU Member=Component T9 C1815
+Added Member To Class: ClassName=U_CPU Member=Component T10 C1815
+Added Member To Class: ClassName=VCCCB Member=Component TP1 Testpoint
+Added Member To Class: ClassName=VCCCB Member=Component TP2 Testpoint
+Added Member To Class: ClassName=VCCCB Member=Component TP3 Testpoint
+Added Member To Class: ClassName=U_CPU Member=Component TP4 Testpoint
+Added Member To Class: ClassName=VCCCB Member=Component U1 LM2596-5.0V
+Added Member To Class: ClassName=VCCCB Member=Component U2 AMS1117-3.3
+Added Member To Class: ClassName=U_CPU Member=Component U3 ESP-32S
+Added Member To Class: ClassName=U_CPU Member=Component U4 RA-02_LORA
+Added Member To Class: ClassName=U_CPU Member=Component U5 CH340G-SM
+Added Member To Class: ClassName=U_CPU Member=Component X1 USB Type C

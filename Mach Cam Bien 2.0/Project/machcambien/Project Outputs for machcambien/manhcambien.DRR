@@ -1,0 +1,23 @@
+----------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: manhcambien.PcbDoc   10/12/2025  9:50:32 PM
+----------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : Top Layer to Bottom Layer
+ASCII RoundHoles File : manhcambien-RoundHoles.TXT
+ASCII SlotHoles File : manhcambien-SlotHoles.TXT
+ASCII RectHoles File : manhcambien-RectHoles.TXT
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      12mil (0.3mm)                                             Round             56        PTH        0.00inch (0.00mm)
+T2      12mil (0.31mm)                                            Round             34        PTH        0.00inch (0.00mm)
+T3      20mil (0.5mm)                                             Slot              4         PTH        0.00inch (0.00mm)
+T4      35mil (0.899mm)                                           Round             8         PTH        0.00inch (0.00mm)
+T5      39mil (1.001mm)                                           Rectangle         3         PTH        0.00inch (0.00mm)
+T6      40mil (1.016mm)                                           Round             31        PTH        0.00inch (0.00mm)
+T7      118mil (3mm)                                              Round             4         PTH        0.00inch (0.00mm)
+T8      26mil (0.65mm)                                            Round             2         NPTH       0.00inch (0.00mm)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              142
+
+Total Processing Time (hh:mm:ss) : 00:00:00

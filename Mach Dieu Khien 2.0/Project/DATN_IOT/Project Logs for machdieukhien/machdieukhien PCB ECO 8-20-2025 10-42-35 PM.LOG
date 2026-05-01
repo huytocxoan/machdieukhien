@@ -1,0 +1,10 @@
+Removed Pin From Net: NetName=IO16 Pin=R22-1
+Removed Pin From Net: NetName=IO17 Pin=R34-1
+Change Component Description : Designator=U1 Old Description=LM2596DSADJG Switching Regulator 3A Adjustable, 1.23 to 37 V, 5-Pin D2PAK New Description=LM2596DSADJG Switching Regulator 3A Adjustable, 1.23 to 37 V, 5-Pin D2PAK | ON Semiconductor LM2596DSADJG
+Added Component: Designator=CN1(XH1X2M-P2.54-TH)
+Added Pin To Net: NetName=IO16 Pin=CN1-1
+Added Pin To Net: NetName=IO17 Pin=CN1-2
+Added Pin To Net: NetName=IO32 Pin=R22-1
+Added Pin To Net: NetName=IO33 Pin=R34-1
+Added Member To Class: ClassName=U_CPU Member=Component CN1 XH1X2-P2.54-TH
+Added Member To Class: ClassName=U_OUTPUT Member=Component LB1 Header 2

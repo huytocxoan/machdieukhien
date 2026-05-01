@@ -1,0 +1,5 @@
+Change Component Description : Designator=U1 Old Description=LM2596DSADJG Switching Regulator 3A Adjustable, 1.23 to 37 V, 5-Pin D2PAK New Description=LM2596DSADJG Switching Regulator 3A Adjustable, 1.23 to 37 V, 5-Pin D2PAK | ON Semiconductor LM2596DSADJG
+Added Member To Class: ClassName=U_CPU Member=Component U3 ESP-32S
+Added Room: Name=U_CPU
+Added Room: Name=U_OUTPUT
+Added Room: Name=VCCCB

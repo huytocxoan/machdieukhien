@@ -1,0 +1,4 @@
+Record=TopLevelDocument|FileName=BLOCK.SchDoc|SheetNumber=1
+Record=SheetSymbol|SourceDocument=BLOCK.SchDoc|Designator=U_CPU|SchDesignator=U_CPU|FileName=CPU.SchDoc|SheetNumber=3|SymbolType=Normal|RawFileName=CPU.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 
+Record=SheetSymbol|SourceDocument=BLOCK.SchDoc|Designator=U_OUTPUT|SchDesignator=U_OUTPUT|FileName=OUTPUT.SchDoc|SheetNumber=4|SymbolType=Normal|RawFileName=OUTPUT.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 
+Record=SheetSymbol|SourceDocument=BLOCK.SchDoc|Designator=U_POWER|SchDesignator=U_POWER|FileName=POWER.SchDoc|SheetNumber=2|SymbolType=Normal|RawFileName=POWER.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 

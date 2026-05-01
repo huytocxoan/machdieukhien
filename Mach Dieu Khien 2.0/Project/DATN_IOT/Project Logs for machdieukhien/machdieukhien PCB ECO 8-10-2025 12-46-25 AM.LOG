@@ -1,0 +1,13 @@
+Removed Member From Class: ClassName=U_CPU Member=BOM1
+Added Pin To Net: NetName=NetBOM4_1 Pin=Q1-3
+Added Pin To Net: NetName=NetBOM1_1 Pin=Q2-3
+Added Pin To Net: NetName=NetFAN_1 Pin=Q3-3
+Added Pin To Net: NetName=NetBOM2_1 Pin=Q4-3
+Added Pin To Net: NetName=NetBOM5_1 Pin=Q5-3
+Added Pin To Net: NetName=NetLED_1 Pin=Q6-3
+Added Pin To Net: NetName=NetBOM3_1 Pin=Q7-3
+Added Pin To Net: NetName=NetBOM6_1 Pin=Q8-3
+Added Member To Class: ClassName=U_CPU Member=Component P1 Header 4
+Added Room: Name=U_CPU
+Added Room: Name=U_OUTPUT
+Added Room: Name=U_POWER

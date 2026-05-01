@@ -1,0 +1,16 @@
+Removed Pin From Net: NetName=GND Pin=U3-2
+Change Component Footprint: Designator=JP3 Old Footprint=HDR1X3 - Female New Footprint=XH1X3M-P2.54-TH
+Change Component Footprint: Designator=JP4 Old Footprint=HDR1X3 - Female New Footprint=XH1X3M-P2.54-TH
+Change Component Footprint: Designator=JP5 Old Footprint=HDR1X3 - Female New Footprint=XH1X3M-P2.54-TH
+Change Component Footprint: Designator=JP6 Old Footprint=HDR1X3 - Female New Footprint=XH1X3M-P2.54-TH
+Change Component Footprint: Designator=JP8 Old Footprint=HDR1X3 - Female New Footprint=XH1X3M-P2.54-TH
+Change Component Footprint: Designator=JP9 Old Footprint=HDR1X3 - Female New Footprint=XH1X3M-P2.54-TH
+Change Component Footprint: Designator=JP10 Old Footprint=HDR1X3 - Female New Footprint=XH1X3M-P2.54-TH
+Change Component Footprint: Designator=JP11 Old Footprint=HDR1X3 - Female New Footprint=XH1X3M-P2.54-TH
+Change Component Footprint: Designator=JP1 Old Footprint=HDR1X4 - Female New Footprint=XH1X4M-P2.54-TH
+Change Component Footprint: Designator=JP2 Old Footprint=HDR1X4 - Female New Footprint=XH1X4M-P2.54-TH
+Change Component Footprint: Designator=JP7 Old Footprint=HDR1X5 - Female New Footprint=XH1X5M-P2.54-TH
+Added Member To Class: ClassName=U_CAMBIEN Member=Component JP7 jp anh sang
+Added Room: Name=U_CAMBIEN
+Added Room: Name=U_CPU
+Added Room: Name=U_POWER

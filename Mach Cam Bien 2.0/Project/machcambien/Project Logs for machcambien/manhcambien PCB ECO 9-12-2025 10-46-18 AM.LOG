@@ -1,0 +1,9 @@
+Removed Pin From Net: NetName=SCL Pin=JP1-4
+Removed Pin From Net: NetName=SCL Pin=JP2-4
+Removed Pin From Net: NetName=SCL Pin=JP7-3
+Removed Pin From Net: NetName=SCL Pin=U1-33
+Added Pin To Net: NetName=SDA Pin=JP1-4
+Added Pin To Net: NetName=SDA Pin=JP2-4
+Added Pin To Net: NetName=SDA Pin=JP7-3
+Added Pin To Net: NetName=SDA Pin=U1-33
+Added Net: Name=SDA

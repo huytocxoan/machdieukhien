@@ -1,0 +1,12 @@
+Added Pin To Net: NetName=VCC5V Pin=C4-2
+Added Pin To Net: NetName=VCC5V Pin=C6-2
+Added Pin To Net: NetName=VCC5V Pin=D1-2
+Added Pin To Net: NetName=VCC5V Pin=J1-1
+Added Pin To Net: NetName=VCC5V Pin=TP2-1
+Added Pin To Net: NetName=VCC5V Pin=U2-16
+Added Pin To Net: NetName=VCC5V Pin=U4-3
+Added Pin To Net: NetName=VCC5V Pin=X1-A4_B9
+Added Pin To Net: NetName=VCC5V Pin=X1-B4_A9
+Added Room: Name=U_CAMBIEN
+Added Room: Name=U_CPU
+Added Room: Name=U_POWER

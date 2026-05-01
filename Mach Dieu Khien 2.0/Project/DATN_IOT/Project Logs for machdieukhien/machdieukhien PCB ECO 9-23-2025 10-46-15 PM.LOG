@@ -1,0 +1,3 @@
+Removed Pin From Net: NetName=IO23 Pin=R16-1
+Added Pin To Net: NetName=IO15 Pin=R16-1
+Added Member To Class: ClassName=U_CPU Member=Component U3 ESP-32S

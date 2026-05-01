@@ -1,0 +1,19 @@
+Added Pin To Net: NetName=NetC6_2 Pin=C4-2
+Added Pin To Net: NetName=VCC3V3 Pin=C10-2
+Added Pin To Net: NetName=VCC3V3 Pin=C11-2
+Added Pin To Net: NetName=VCC3V3 Pin=C15-2
+Added Pin To Net: NetName=NetC6_2 Pin=J1-1
+Added Pin To Net: NetName=VCC3V3 Pin=JP1-1
+Added Pin To Net: NetName=VCC3V3 Pin=JP2-1
+Added Pin To Net: NetName=VCC3V3 Pin=JP6-2
+Added Pin To Net: NetName=VCC3V3 Pin=JP7-1
+Added Pin To Net: NetName=VCC3V3 Pin=JP7-5
+Added Pin To Net: NetName=VCC3V3 Pin=JP8-2
+Added Pin To Net: NetName=NetC6_2 Pin=U2-16
+Added Pin To Net: NetName=NetC6_2 Pin=X1-A4_B9
+Added Pin To Net: NetName=NetC6_2 Pin=X1-B4_A9
+Change Net Name : Old Net Name=NetC6_2 New Net Name=VCC5V
+Added Pin To Net: NetName=NetD1_1 Pin=D1-1
+Added Pin To Net: NetName=NetD1_1 Pin=J2-1
+Added Net: Name=NetD1_1
+Added Member To Class: ClassName=U_POWER Member=Component D1 B340A

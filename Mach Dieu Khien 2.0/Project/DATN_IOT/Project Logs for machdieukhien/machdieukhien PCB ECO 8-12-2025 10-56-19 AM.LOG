@@ -1,0 +1,9 @@
+Removed Pin From Net: NetName=NetD1_1 Pin=L1-1
+Removed Pin From Net: NetName=VCC5V Pin=L1-2
+Change Component Description : Designator=U1 Old Description=LM2596DSADJG Switching Regulator 3A Adjustable, 1.23 to 37 V, 5-Pin D2PAK New Description=LM2596DSADJG Switching Regulator 3A Adjustable, 1.23 to 37 V, 5-Pin D2PAK | ON Semiconductor LM2596DSADJG
+Added Component: Designator=L1(L-WIRE-CD75-SM)
+Added Pin To Net: NetName=NetD1_1 Pin=L1-1
+Added Pin To Net: NetName=VCC5V Pin=L1-2
+Added Room: Name=U_CPU
+Added Room: Name=U_OUTPUT
+Added Room: Name=U_POWER

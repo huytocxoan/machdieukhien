@@ -1,0 +1,61 @@
+Change Component Footprint: Designator=C5 Old Footprint=C0603 New Footprint=Tu 0805
+Change Component Footprint: Designator=C6 Old Footprint=C0603 New Footprint=Tu 0805
+Change Component Footprint: Designator=C7 Old Footprint=C0603 New Footprint=Tu 0805
+Change Component Footprint: Designator=C1 Old Footprint=CAP_ALUM_SMD_3054_TYPE_A New Footprint=CAP_ALUM_SMD_4054_TYPE_B
+Change Component Footprint: Designator=C2 Old Footprint=CAP_ALUM_SMD_3054_TYPE_A New Footprint=CAP_ALUM_SMD_4054_TYPE_B
+Added Member To Class: ClassName=U_OUTPUT Member=Component LED2 LED SMD
+Added Member To Class: ClassName=U_OUTPUT Member=Component LED4 LED SMD
+Added Member To Class: ClassName=U_OUTPUT Member=Component LED5 LED SMD
+Added Member To Class: ClassName=U_OUTPUT Member=Component LED6 LED SMD
+Added Member To Class: ClassName=U_OUTPUT Member=Component LED7 LED SMD
+Added Member To Class: ClassName=U_OUTPUT Member=Component LED8 LED SMD
+Added Member To Class: ClassName=U_OUTPUT Member=Component LED9 LED SMD
+Added Member To Class: ClassName=U_OUTPUT Member=Component P2 Header 2
+Added Member To Class: ClassName=U_OUTPUT Member=Component P3 Header 2
+Added Member To Class: ClassName=U_OUTPUT Member=Component P4 Header 2
+Added Member To Class: ClassName=U_OUTPUT Member=Component P5 Header 2
+Added Member To Class: ClassName=U_OUTPUT Member=Component P6 Header 2
+Added Member To Class: ClassName=U_OUTPUT Member=Component P7 Header 2
+Added Member To Class: ClassName=U_OUTPUT Member=Component P8 Header 2
+Added Member To Class: ClassName=U_OUTPUT Member=Component Q1 IRLML6402
+Added Member To Class: ClassName=U_OUTPUT Member=Component Q3 IRLML6402
+Added Member To Class: ClassName=U_OUTPUT Member=Component Q4 IRLML6402
+Added Member To Class: ClassName=U_OUTPUT Member=Component Q5 IRLML6402
+Added Member To Class: ClassName=U_OUTPUT Member=Component Q6 IRLML6402
+Added Member To Class: ClassName=U_OUTPUT Member=Component Q7 IRLML6402
+Added Member To Class: ClassName=U_OUTPUT Member=Component Q8 IRLML6402
+Added Member To Class: ClassName=U_OUTPUT Member=Component R6 10K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R8 1K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R10 1K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R12 10K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R14 10K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R15 1K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R16 1K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R17 10K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R18 10K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R19 10K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R20 1K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R21 1K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R22 1K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R23 1K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R24 10K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R25 10K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R26 10K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R27 1K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R28 1K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R29 10K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R30 10K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R31 10K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R32 1K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R33 1K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R34 1K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R35 1K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R36 10K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R37 10K
+Added Member To Class: ClassName=U_OUTPUT Member=Component T1 C1815
+Added Member To Class: ClassName=U_OUTPUT Member=Component T3 C1815
+Added Member To Class: ClassName=U_OUTPUT Member=Component T4 C1815
+Added Member To Class: ClassName=U_OUTPUT Member=Component T5 C1815
+Added Member To Class: ClassName=U_OUTPUT Member=Component T6 C1815
+Added Member To Class: ClassName=U_OUTPUT Member=Component T7 C1815
+Added Member To Class: ClassName=U_OUTPUT Member=Component T8 C1815

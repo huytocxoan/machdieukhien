@@ -1,0 +1,10 @@
+Removed Pin From Net: NetName=IO17 Pin=P1-2
+Removed Pin From Net: NetName=IO16 Pin=P1-3
+Removed Pin From Net: NetName=IO4 Pin=P1-4
+Removed Pin From Net: NetName=IO15 Pin=P1-5
+Change Component Footprint: Designator=P1 Old Footprint=HDR1X5 - Female New Footprint=HDR1X4 - Female
+Change Component Comment : Designator=P1 Old Comment=Header 5 New Comment=Header 4
+Added Pin To Net: NetName=IO17 Pin=P1-1
+Added Pin To Net: NetName=IO16 Pin=P1-2
+Added Pin To Net: NetName=IO4 Pin=P1-3
+Added Pin To Net: NetName=IO15 Pin=P1-4

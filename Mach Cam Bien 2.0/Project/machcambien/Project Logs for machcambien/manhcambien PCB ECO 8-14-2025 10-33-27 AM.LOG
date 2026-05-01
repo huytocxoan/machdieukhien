@@ -1,0 +1,14 @@
+Added Pin To Net: NetName=VCC3V3 Pin=C10-2
+Added Pin To Net: NetName=VCC3V3 Pin=C11-2
+Added Pin To Net: NetName=VCC3V3 Pin=C15-2
+Added Pin To Net: NetName=VCC3V3 Pin=JP1-1
+Added Pin To Net: NetName=VCC3V3 Pin=JP2-1
+Added Pin To Net: NetName=VCC3V3 Pin=JP6-2
+Added Pin To Net: NetName=VCC3V3 Pin=JP7-1
+Added Pin To Net: NetName=VCC3V3 Pin=JP7-5
+Added Pin To Net: NetName=VCC3V3 Pin=JP8-2
+Added Pin To Net: NetName=NetC6_2 Pin=C6-2
+Added Pin To Net: NetName=NetC6_2 Pin=D1-2
+Added Pin To Net: NetName=NetC6_2 Pin=TP2-1
+Added Pin To Net: NetName=NetC6_2 Pin=U4-3
+Added Net: Name=NetC6_2

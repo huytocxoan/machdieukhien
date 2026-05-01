@@ -1,0 +1,116 @@
+Removed Member From Class: ClassName=U_CPU Member=C?
+Removed Member From Class: ClassName=U_POWER Member=C?
+Removed Member From Class: ClassName=U_POWER Member=J?
+Removed Member From Class: ClassName=U_CPU Member=LED?
+Removed Member From Class: ClassName=U_POWER Member=R?
+Removed Member From Class: ClassName=U_CPU Member=TP?
+Removed Member From Class: ClassName=U_CPU Member=U?
+Change Component Designator: OldDesignator=C? NewDesignator=C1
+Change Component Designator: OldDesignator=C? NewDesignator=C2
+Change Component Designator: OldDesignator=C? NewDesignator=C3
+Change Component Designator: OldDesignator=C? NewDesignator=C4
+Change Component Designator: OldDesignator=C? NewDesignator=C5
+Change Component Designator: OldDesignator=C? NewDesignator=C6
+Change Component Designator: OldDesignator=C? NewDesignator=C7
+Change Component Designator: OldDesignator=C? NewDesignator=C8
+Change Component Designator: OldDesignator=C? NewDesignator=C9
+Change Component Designator: OldDesignator=C? NewDesignator=C10
+Change Component Designator: OldDesignator=C? NewDesignator=C11
+Change Component Designator: OldDesignator=C? NewDesignator=C12
+Change Component Designator: OldDesignator=C? NewDesignator=C13
+Change Component Designator: OldDesignator=C? NewDesignator=C14
+Change Component Designator: OldDesignator=C? NewDesignator=C15
+Change Component Designator: OldDesignator=C? NewDesignator=C16
+Change Component Designator: OldDesignator=D? NewDesignator=D1
+Change Component Designator: OldDesignator=J? NewDesignator=J1
+Change Component Designator: OldDesignator=J? NewDesignator=J2
+Change Component Designator: OldDesignator=JP? NewDesignator=JP1
+Change Component Designator: OldDesignator=JP? NewDesignator=JP2
+Change Component Designator: OldDesignator=JP? NewDesignator=JP3
+Change Component Designator: OldDesignator=JP? NewDesignator=JP4
+Change Component Designator: OldDesignator=JP? NewDesignator=JP5
+Change Component Designator: OldDesignator=JP? NewDesignator=JP6
+Change Component Designator: OldDesignator=JP? NewDesignator=JP7
+Change Component Designator: OldDesignator=JP? NewDesignator=JP8
+Change Component Designator: OldDesignator=JP? NewDesignator=JP9
+Change Component Designator: OldDesignator=JP? NewDesignator=JP10
+Change Component Designator: OldDesignator=JP? NewDesignator=JP11
+Change Component Designator: OldDesignator=LED? NewDesignator=LED1
+Change Component Designator: OldDesignator=LED? NewDesignator=LED2
+Change Component Designator: OldDesignator=P? NewDesignator=P1
+Change Component Designator: OldDesignator=P? NewDesignator=P2
+Change Component Designator: OldDesignator=R? NewDesignator=R1
+Change Component Designator: OldDesignator=R? NewDesignator=R2
+Change Component Designator: OldDesignator=R? NewDesignator=R3
+Change Component Designator: OldDesignator=R? NewDesignator=R4
+Change Component Designator: OldDesignator=R? NewDesignator=R5
+Change Component Designator: OldDesignator=R? NewDesignator=R6
+Change Component Designator: OldDesignator=S? NewDesignator=S1
+Change Component Designator: OldDesignator=T? NewDesignator=T1
+Change Component Designator: OldDesignator=T? NewDesignator=T2
+Change Component Designator: OldDesignator=TP? NewDesignator=TP1
+Change Component Designator: OldDesignator=TP? NewDesignator=TP2
+Change Component Designator: OldDesignator=TP? NewDesignator=TP3
+Change Component Designator: OldDesignator=U? NewDesignator=U1
+Change Component Designator: OldDesignator=U? NewDesignator=U2
+Change Component Designator: OldDesignator=U? NewDesignator=U3
+Change Component Designator: OldDesignator=U? NewDesignator=U4
+Change Component Designator: OldDesignator=X? NewDesignator=X1
+Change Net Name : Old Net Name=NetC?_1 New Net Name=NetC3_1
+Change Net Name : Old Net Name=NetD?_1 New Net Name=NetD1_1
+Change Net Name : Old Net Name=NetJP?_1 New Net Name=NetJP3_1
+Change Net Name : Old Net Name=NetJP?_1 New Net Name=NetJP4_1
+Change Net Name : Old Net Name=NetJP?_1 New Net Name=NetJP5_1
+Change Net Name : Old Net Name=NetJP?_1 New Net Name=NetJP9_1
+Change Net Name : Old Net Name=NetJP?_1 New Net Name=NetJP10_1
+Change Net Name : Old Net Name=NetJP?_1 New Net Name=NetJP11_1
+Change Net Name : Old Net Name=NetLED?_1 New Net Name=NetLED1_1
+Change Net Name : Old Net Name=NetLED?_1 New Net Name=NetLED2_1
+Change Net Name : Old Net Name=NetR?_1 New Net Name=NetR5_1
+Change Net Name : Old Net Name=NetU?_5 New Net Name=NetU2_5
+Change Net Name : Old Net Name=NetU?_6 New Net Name=NetU2_6
+Added Pin To Net: NetName=NetR2_1 Pin=R2-1
+Added Pin To Net: NetName=NetR2_1 Pin=T1-1
+Added Net: Name=NetR2_1
+Added Pin To Net: NetName=NetR4_1 Pin=R4-1
+Added Pin To Net: NetName=NetR4_1 Pin=S1-1
+Added Net: Name=NetR4_1
+Added Member To Class: ClassName=U_CPU Member=Component C1 0.1µF
+Added Member To Class: ClassName=U_CPU Member=Component C2 1µF
+Added Member To Class: ClassName=U_CPU Member=Component C3 100nF
+Added Member To Class: ClassName=U_CPU Member=Component C4 100nF
+Added Member To Class: ClassName=U_CPU Member=Component C5 47 µF
+Added Member To Class: ClassName=U_POWER Member=Component C6 104
+Added Member To Class: ClassName=U_POWER Member=Component C7 104
+Added Member To Class: ClassName=U_CAMBIEN Member=Component C8 100nF
+Added Member To Class: ClassName=U_CAMBIEN Member=Component C9 100nF
+Added Member To Class: ClassName=U_CAMBIEN Member=Component C11 100nF
+Added Member To Class: ClassName=U_CAMBIEN Member=Component C12 100nF
+Added Member To Class: ClassName=U_CAMBIEN Member=Component C13 100nF
+Added Member To Class: ClassName=U_CAMBIEN Member=Component C14 100nF
+Added Member To Class: ClassName=U_CAMBIEN Member=Component C15 100nF
+Added Member To Class: ClassName=U_CAMBIEN Member=Component C16 100nF
+Added Member To Class: ClassName=U_POWER Member=Component J2 DC-043
+Added Member To Class: ClassName=U_CAMBIEN Member=Component JP1 JP hien thi
+Added Member To Class: ClassName=U_CAMBIEN Member=Component JP2 JP nhietdo
+Added Member To Class: ClassName=U_CAMBIEN Member=Component JP3 jp dad 1
+Added Member To Class: ClassName=U_CAMBIEN Member=Component JP5 jp dad 2
+Added Member To Class: ClassName=U_CAMBIEN Member=Component JP6 JP them
+Added Member To Class: ClassName=U_CAMBIEN Member=Component JP7 jp anh sang
+Added Member To Class: ClassName=U_CAMBIEN Member=Component JP8 JP them
+Added Member To Class: ClassName=U_CAMBIEN Member=Component JP9 jp dad 4
+Added Member To Class: ClassName=U_CAMBIEN Member=Component JP10 jp dad 5
+Added Member To Class: ClassName=U_CAMBIEN Member=Component JP11 jp dad 6
+Added Member To Class: ClassName=U_CPU Member=Component LED1 LED SMD
+Added Member To Class: ClassName=U_CPU Member=Component P2 Header 4
+Added Member To Class: ClassName=U_CPU Member=Component R2 10k
+Added Member To Class: ClassName=U_CPU Member=Component R3 Res1
+Added Member To Class: ClassName=U_CPU Member=Component R4 Res1
+Added Member To Class: ClassName=U_CPU Member=Component R5 10k
+Added Member To Class: ClassName=U_POWER Member=Component R6 1k
+Added Member To Class: ClassName=U_CPU Member=Component T2 C1815
+Added Member To Class: ClassName=U_CPU Member=Component TP1 Testpoint
+Added Member To Class: ClassName=U_POWER Member=Component TP2 Testpoint
+Added Member To Class: ClassName=U_CPU Member=Component U1 ESP-32S
+Added Member To Class: ClassName=U_CPU Member=Component U2 CH340G-SM
+Added Member To Class: ClassName=U_CPU Member=Component U3 RA-02_LORA

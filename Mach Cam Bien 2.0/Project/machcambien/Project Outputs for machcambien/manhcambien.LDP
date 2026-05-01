@@ -1,0 +1,4 @@
+Layer Pairs Export File for PCB: C:\Users\ACER\OneDrive\Máy tính\DATN\Mach Cam Bien 2.0\PCB\manhcambien.PcbDoc
+LayersSetName=Top_Bot_Thru_Holes|DrillFile=manhcambien-roundholes.txt|DrillLayers=gtl,gbl
+LayersSetName=Top_Bot_Slot_Holes|DrillFile=manhcambien-slotholes.txt|DrillLayers=gtl,gbl
+LayersSetName=Top_Bot_Rect_Holes|DrillFile=manhcambien-rectholes.txt|DrillLayers=gtl,gbl

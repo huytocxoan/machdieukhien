@@ -1,0 +1,26 @@
+Removed Pin From Net: NetName=#EN Pin=R3-1
+Removed Pin From Net: NetName=#EN Pin=R4-2
+Change Component Comment : Designator=R3 Old Comment=Res1 New Comment=12k
+Change Component Comment : Designator=R4 Old Comment=Res1 New Comment=470
+Change component parameters: Designator = "R3" ("R3"); Footprint = "Tro SMD 0805"; UniqueID = "\TUBQHIUX\UVMXBVIO" ("\TUBQHIUX\UVMXBVIO")
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "Dán"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH005236"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "Tr? 0805 5% 1R"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R4" ("R4"); Footprint = "Tro SMD 0805"; UniqueID = "\TUBQHIUX\LDTOSUHZ" ("\TUBQHIUX\LDTOSUHZ")
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "Dán"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH005236"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "Tr? 0805 5% 1R"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=#EN Pin=R3-2
+Added Pin To Net: NetName=#EN Pin=R4-1
+Added Pin To Net: NetName=NetR4_2 Pin=R4-2
+Added Pin To Net: NetName=NetR4_2 Pin=S1-1
+Added Net: Name=NetR4_2
+Added Room: Name=U_CAMBIEN
+Added Room: Name=U_CPU
+Added Room: Name=U_POWER

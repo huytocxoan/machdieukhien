@@ -1,0 +1,33 @@
+Removed Pin From Net: NetName=VCC5V Pin=C6-2
+Removed Pin From Net: NetName=GND Pin=C8-1
+Removed Pin From Net: NetName=GND Pin=C9-1
+Removed Pin From Net: NetName=VCC5V Pin=D1-2
+Removed Pin From Net: NetName=NetD1_1 Pin=D2-1
+Removed Pin From Net: NetName=GND Pin=LED3-2
+Removed Pin From Net: NetName=VCC5V Pin=TP2-1
+Removed Pin From Net: NetName=VCC5V Pin=U4-3
+Removed Pin From Net: NetName=GND Pin=U5-1
+Removed Member From Class: ClassName=U_POWER Member=C17
+Removed Member From Class: ClassName=U_POWER Member=C18
+Removed Member From Class: ClassName=U_POWER Member=D2
+Removed Member From Class: ClassName=U_POWER Member=LED3
+Removed Member From Class: ClassName=U_POWER Member=R7
+Removed Member From Class: ClassName=U_POWER Member=TP4
+Removed Member From Class: ClassName=U_POWER Member=TP5
+Removed Member From Class: ClassName=U_POWER Member=U5
+Added Pin To Net: NetName=VCC3V3 Pin=C10-2
+Added Pin To Net: NetName=VCC3V3 Pin=C11-2
+Added Pin To Net: NetName=VCC3V3 Pin=C15-2
+Added Pin To Net: NetName=VCC3V3 Pin=JP1-1
+Added Pin To Net: NetName=VCC3V3 Pin=JP2-1
+Added Pin To Net: NetName=VCC3V3 Pin=JP6-2
+Added Pin To Net: NetName=VCC3V3 Pin=JP7-1
+Added Pin To Net: NetName=VCC3V3 Pin=JP7-5
+Added Pin To Net: NetName=VCC3V3 Pin=JP8-2
+Added Member To Class: ClassName=U_CAMBIEN Member=Component C10 100nF
+Added Member To Class: ClassName=U_CAMBIEN Member=Component C11 100nF
+Added Member To Class: ClassName=U_CAMBIEN Member=Component C12 100nF
+Added Member To Class: ClassName=U_CAMBIEN Member=Component C13 100nF
+Added Member To Class: ClassName=U_CAMBIEN Member=Component C14 100nF
+Added Member To Class: ClassName=U_CAMBIEN Member=Component C15 100nF
+Added Member To Class: ClassName=U_CAMBIEN Member=Component C16 100nF

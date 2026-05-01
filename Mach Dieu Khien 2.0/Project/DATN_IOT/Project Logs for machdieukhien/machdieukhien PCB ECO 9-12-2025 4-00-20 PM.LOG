@@ -1,0 +1,6 @@
+Removed Pin From Net: NetName=VCC5V Pin=D2-1
+Removed Member From Class: ClassName=VCCCB Member=D2
+Change Component Description : Designator=U1 Old Description=LM2596DSADJG Switching Regulator 3A Adjustable, 1.23 to 37 V, 5-Pin D2PAK New Description=LM2596DSADJG Switching Regulator 3A Adjustable, 1.23 to 37 V, 5-Pin D2PAK | ON Semiconductor LM2596DSADJG
+Added Pin To Net: NetName=VCC5V Pin=C3-2
+Added Pin To Net: NetName=VCC5V Pin=U2-3
+Added Member To Class: ClassName=VCCCB Member=Component U1 LM2596-5.0V

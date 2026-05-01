@@ -1,0 +1,18 @@
+Removed Pin From Net: NetName=GND Pin=D1-2
+Change Component Footprint: Designator=D1 Old Footprint=SOD-323_L1.8-W1.3-LS2.5-RD New Footprint=DO-214AC
+Change Component Comment : Designator=D1 Old Comment=1N5824 New Comment=B340A
+Change component parameters: Designator = "D1" ("D1"); Footprint = "SOD-323_L1.8-W1.3-LS2.5-RD"; UniqueID = "\CEZEAYBJ\OEDEYKJQ" ("\CEZEAYBJ\OEDEYKJQ")
+Change component parameters (AddParameter): Name = "Code_JEDEC"; Value = "DO-214-AA"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PackageReference"; Value = "SMB"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=D1-1
+Added Pin To Net: NetName=NetD1_2 Pin=D1-2
+Added Pin To Net: NetName=NetD1_2 Pin=L1-1
+Added Pin To Net: NetName=NetD1_2 Pin=U1-2
+Added Net: Name=NetD1_2
+Added Room: Name=U_CPU
+Added Room: Name=U_OUTPUT
+Added Room: Name=VCCCB

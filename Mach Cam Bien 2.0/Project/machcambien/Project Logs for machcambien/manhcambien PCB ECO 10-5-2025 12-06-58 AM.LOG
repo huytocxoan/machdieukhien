@@ -1,0 +1,35 @@
+Removed Pin From Net: NetName=GND Pin=C13-1
+Removed Pin From Net: NetName=VCC5V Pin=C13-2
+Removed Pin From Net: NetName=GND Pin=C18-1
+Removed Pin From Net: NetName=VCC5V Pin=C18-2
+Removed Pin From Net: NetName=VCC5V Pin=JP4-2
+Removed Pin From Net: NetName=GND Pin=JP4-3
+Removed Pin From Net: NetName=VCC5V Pin=JP11-2
+Removed Pin From Net: NetName=GND Pin=JP11-3
+Removed Pin From Net: NetName=VCC3V3 Pin=R7-1
+Removed Pin From Net: NetName=IO0 Pin=R7-2
+Removed Pin From Net: NetName=IO0 Pin=R8-1
+Removed Pin From Net: NetName=GND Pin=S2-2
+Removed Member From Class: ClassName=U_CAMBIEN Member=C16
+Removed Member From Class: ClassName=U_CAMBIEN Member=C18
+Removed Member From Class: ClassName=U_CAMBIEN Member=JP10
+Removed Member From Class: ClassName=U_CAMBIEN Member=JP11
+Removed Member From Class: ClassName=U_CPU Member=R7
+Removed Member From Class: ClassName=U_CPU Member=R8
+Removed Member From Class: ClassName=U_CPU Member=S2
+Change Component Designator: OldDesignator=C10 NewDesignator=C8
+Change Component Designator: OldDesignator=C11 NewDesignator=C9
+Change Component Designator: OldDesignator=C12 NewDesignator=C11
+Change Component Designator: OldDesignator=C14 NewDesignator=C12
+Change Component Designator: OldDesignator=C15 NewDesignator=C10
+Change Component Designator: OldDesignator=C16 NewDesignator=C13
+Change Component Designator: OldDesignator=C17 NewDesignator=C14
+Change Component Designator: OldDesignator=JP5 NewDesignator=JP4
+Change Component Designator: OldDesignator=JP6 NewDesignator=JP5
+Change Component Designator: OldDesignator=JP7 NewDesignator=JP6
+Change Component Designator: OldDesignator=JP8 NewDesignator=JP7
+Change Component Designator: OldDesignator=JP9 NewDesignator=JP8
+Change Component Designator: OldDesignator=JP10 NewDesignator=JP9
+Change Net Name : Old Net Name=NetJP5_1 New Net Name=NetJP4_1
+Change Net Name : Old Net Name=NetJP9_1 New Net Name=NetJP8_1
+Change Net Name : Old Net Name=NetJP10_1 New Net Name=NetJP9_1

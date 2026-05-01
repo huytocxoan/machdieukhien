@@ -1,0 +1,125 @@
+************************************************************
+       Database Update Report 10/31/2025 2:57:22 PM
+************************************************************
+
+Summary
+=======
+
+Failed to Match
+---------------
+C1, C10, C11, C12, C13, C14, C2, C3, C4, C5, C6, C7, 
+C8, C9, D1, J1, J2, JP1, JP2, JP3, JP4, JP5, JP6, 
+JP7, JP8, JP9, LED1, LED2, P1, P2, R1, R2, R3, R4, 
+R5, R6, S1, T1, T2, TP1, TP2, TP3, U1, U2, U3, U4, 
+X1
+
+Found Matches
+-------------
+NONE
+
+Queries for Sheet: C:\Users\ACER\OneDrive\Máy tính\DATN\Mach Cam Bien 2.0\SCH\CPU.SchDoc
+========================================================================================
+
+Part: C1
+--------
+Part: C2
+--------
+Part: C3
+--------
+Part: C4
+--------
+Part: C5
+--------
+Part: J1
+--------
+Part: LED1
+----------
+Part: P1
+--------
+Part: P2
+--------
+Part: R1
+--------
+Part: R2
+--------
+Part: R3
+--------
+Part: R4
+--------
+Part: R5
+--------
+Part: S1
+--------
+Part: T1
+--------
+Part: T2
+--------
+Part: TP1
+---------
+Part: U1
+--------
+Part: U2
+--------
+Part: U3
+--------
+Part: X1
+--------
+Queries for Sheet: C:\Users\ACER\OneDrive\Máy tính\DATN\Mach Cam Bien 2.0\SCH\POWER.SchDoc
+==========================================================================================
+
+Part: C6
+--------
+Part: C7
+--------
+Part: D1
+--------
+Part: J2
+--------
+Part: LED2
+----------
+Part: R6
+--------
+Part: TP2
+---------
+Part: TP3
+---------
+Part: U4
+--------
+Queries for Sheet: C:\Users\ACER\OneDrive\Máy tính\DATN\Mach Cam Bien 2.0\SCH\BLOCK.SchDoc
+==========================================================================================
+
+Queries for Sheet: C:\Users\ACER\OneDrive\Máy tính\DATN\Mach Cam Bien 2.0\SCH\CAMBIEN.SchDoc
+============================================================================================
+
+Part: C8
+--------
+Part: C9
+--------
+Part: C10
+---------
+Part: C11
+---------
+Part: C12
+---------
+Part: C13
+---------
+Part: C14
+---------
+Part: JP1
+---------
+Part: JP2
+---------
+Part: JP3
+---------
+Part: JP4
+---------
+Part: JP5
+---------
+Part: JP6
+---------
+Part: JP7
+---------
+Part: JP8
+---------
+Part: JP9
+---------

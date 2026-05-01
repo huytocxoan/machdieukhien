@@ -1,0 +1,38 @@
+Removed Pin From Net: NetName=GND Pin=LED-2
+Removed Pin From Net: NetName=VCC5V Pin=Q6-2
+Removed Pin From Net: NetName=VCC5V Pin=R26-2
+Removed Member From Class: ClassName=U_OUTPUT Member=LED
+Change Component Footprint: Designator=BOM1 Old Footprint=HDR1X2 New Footprint=XH1X2M-P2.54-TH
+Change Component Footprint: Designator=BOM2 Old Footprint=HDR1X2 New Footprint=XH1X2M-P2.54-TH
+Change Component Footprint: Designator=BOM3 Old Footprint=HDR1X2 New Footprint=XH1X2M-P2.54-TH
+Change Component Footprint: Designator=BOM4 Old Footprint=HDR1X2 New Footprint=XH1X2M-P2.54-TH
+Change Component Footprint: Designator=BOM5 Old Footprint=HDR1X2 New Footprint=XH1X2M-P2.54-TH
+Change Component Footprint: Designator=BOM6 Old Footprint=HDR1X2 New Footprint=XH1X2M-P2.54-TH
+Change Component Footprint: Designator=FAN Old Footprint=HDR1X2 New Footprint=XH1X2M-P2.54-TH
+Change Component Comment : Designator=BOM1 Old Comment=Header 2 New Comment=XH1X2-P2.54-TH
+Change Component Comment : Designator=BOM2 Old Comment=Header 2 New Comment=XH1X2-P2.54-TH
+Change Component Comment : Designator=BOM3 Old Comment=Header 2 New Comment=XH1X2-P2.54-TH
+Change Component Comment : Designator=BOM4 Old Comment=Header 2 New Comment=XH1X2-P2.54-TH
+Change Component Comment : Designator=BOM5 Old Comment=Header 2 New Comment=XH1X2-P2.54-TH
+Change Component Comment : Designator=BOM6 Old Comment=Header 2 New Comment=XH1X2-P2.54-TH
+Change Component Comment : Designator=FAN Old Comment=Header 2 New Comment=XH1X2-P2.54-TH
+Change component parameters: Designator = "BOM1" ("BOM1"); Footprint = "HDR1X2"; UniqueID = "\EYKEDYWC\WQAFTQHA" ("\EYKEDYWC\WQAFTQHA")
+Change component parameters: Designator = "BOM2" ("BOM2"); Footprint = "HDR1X2"; UniqueID = "\EYKEDYWC\HZMIMMAN" ("\EYKEDYWC\HZMIMMAN")
+Change component parameters: Designator = "BOM3" ("BOM3"); Footprint = "HDR1X2"; UniqueID = "\EYKEDYWC\RVVGOGPW" ("\EYKEDYWC\RVVGOGPW")
+Change component parameters: Designator = "BOM4" ("BOM4"); Footprint = "HDR1X2"; UniqueID = "\EYKEDYWC\HHLTXXXU" ("\EYKEDYWC\HHLTXXXU")
+Change component parameters: Designator = "BOM5" ("BOM5"); Footprint = "HDR1X2"; UniqueID = "\EYKEDYWC\IKHFJMCQ" ("\EYKEDYWC\IKHFJMCQ")
+Change component parameters: Designator = "BOM6" ("BOM6"); Footprint = "HDR1X2"; UniqueID = "\EYKEDYWC\ZSGDDSKE" ("\EYKEDYWC\ZSGDDSKE")
+Change component parameters: Designator = "FAN" ("FAN"); Footprint = "HDR1X2"; UniqueID = "\EYKEDYWC\BUBNTBUU" ("\EYKEDYWC\BUBNTBUU")
+Added Component: Designator=LIGHT(XH1X2M-P2.54-TH)
+Added Pin To Net: NetName=GND Pin=LIGHT-2
+Added Pin To Net: NetName=NetC1_1 Pin=Q6-2
+Added Pin To Net: NetName=NetC1_1 Pin=R26-2
+Change Net Name : Old Net Name=NetC1_1 New Net Name=VCC12V
+Added Pin To Net: NetName=NetLIGHT_1 Pin=LIGHT-1
+Added Pin To Net: NetName=NetLIGHT_1 Pin=Q6-3
+Added Pin To Net: NetName=NetLIGHT_1 Pin=R27-1
+Added Net: Name=NetLIGHT_1
+Added Member To Class: ClassName=U_OUTPUT Member=Component LIGHT XH1X2-P2.54-TH
+Added Room: Name=U_CPU
+Added Room: Name=U_OUTPUT
+Added Room: Name=VCCCB

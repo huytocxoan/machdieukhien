@@ -1,0 +1,4 @@
+Change Net Color : Old Net Color=RGB(110, 110, 255) New Net Color=Default
+Added Room: Name=U_CPU
+Added Room: Name=U_OUTPUT
+Added Room: Name=VCCCB

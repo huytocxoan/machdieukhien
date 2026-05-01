@@ -1,0 +1,2 @@
+Change Component Footprint: Designator=L1 Old Footprint=L-WIRE-CD75-SM New Footprint=L-WIRE-CDRH74R-SM
+Added Member To Class: ClassName=U_POWER Member=Component L1 10uH

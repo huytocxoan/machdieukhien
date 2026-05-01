@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=RTS Pin=U2-13
+Removed Pin From Net: NetName=DTR Pin=U2-14
+Added Pin To Net: NetName=DTR Pin=U2-13
+Added Pin To Net: NetName=RTS Pin=U2-14

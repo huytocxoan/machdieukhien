@@ -1,0 +1,98 @@
+Removed Pin From Net: NetName=GND Pin=BOM2-2
+Removed Pin From Net: NetName=GND Pin=BOM4-2
+Removed Pin From Net: NetName=VCC5V Pin=Q2-2
+Removed Pin From Net: NetName=VCC5V Pin=Q4-2
+Removed Pin From Net: NetName=VCC5V Pin=R8-1
+Removed Pin From Net: NetName=VCC5V Pin=R10-2
+Removed Pin From Net: NetName=IO4 Pin=R11-1
+Removed Pin From Net: NetName=IO33 Pin=R12-1
+Removed Pin From Net: NetName=GND Pin=R14-1
+Removed Pin From Net: NetName=VCC5V Pin=R15-1
+Removed Pin From Net: NetName=VCC5V Pin=R18-2
+Removed Pin From Net: NetName=IO32 Pin=R19-1
+Removed Pin From Net: NetName=IO22 Pin=R20-1
+Removed Pin From Net: NetName=GND Pin=R22-1
+Removed Pin From Net: NetName=IO21 Pin=R27-1
+Removed Pin From Net: NetName=IO25 Pin=R28-1
+Removed Pin From Net: NetName=GND Pin=T4-2
+Removed Pin From Net: NetName=GND Pin=T6-2
+Removed Pin From Net: NetName=VCC3V3 Pin=U2-4
+Removed Pin From Net: NetName=GND Pin=U3-39_1
+Removed Pin From Net: NetName=GND Pin=U3-39_2
+Removed Pin From Net: NetName=GND Pin=U3-39_3
+Removed Pin From Net: NetName=GND Pin=U3-39_4
+Removed Pin From Net: NetName=GND Pin=U3-39_5
+Removed Pin From Net: NetName=GND Pin=U3-39_6
+Removed Pin From Net: NetName=GND Pin=U3-39_7
+Removed Pin From Net: NetName=GND Pin=U3-39_8
+Removed Pin From Net: NetName=GND Pin=U3-39_9
+Removed Pin From Net: NetName=GND Pin=U3-39_10
+Removed Pin From Net: NetName=GND Pin=U3-39_11
+Removed Pin From Net: NetName=GND Pin=U3-39_12
+Removed Pin From Net: NetName=GND Pin=U3-39_13
+Removed Pin From Net: NetName=GND Pin=U3-39_14
+Removed Pin From Net: NetName=GND Pin=U3-39_15
+Removed Pin From Net: NetName=GND Pin=U3-39_16
+Removed Pin From Net: NetName=GND Pin=U3-39_17
+Removed Pin From Net: NetName=GND Pin=U3-39_18
+Removed Pin From Net: NetName=GND Pin=U3-39_19
+Removed Pin From Net: NetName=GND Pin=U3-39_20
+Removed Pin From Net: NetName=GND Pin=U3-39_21
+Removed Member From Class: ClassName=U_OUTPUT Member=BOM4
+Removed Member From Class: ClassName=U_OUTPUT Member=LB3
+Change Component Designator: OldDesignator=BOM3 NewDesignator=BOM2
+Change Component Designator: OldDesignator=LB4 NewDesignator=LB2
+Change Component Designator: OldDesignator=Q3 NewDesignator=Q2
+Change Component Designator: OldDesignator=Q5 NewDesignator=Q3
+Change Component Designator: OldDesignator=Q6 NewDesignator=Q4
+Change Component Designator: OldDesignator=R16 NewDesignator=R8
+Change Component Designator: OldDesignator=R17 NewDesignator=R10
+Change Component Designator: OldDesignator=R19 NewDesignator=R12
+Change Component Designator: OldDesignator=R21 NewDesignator=R14
+Change Component Designator: OldDesignator=R23 NewDesignator=R15
+Change Component Designator: OldDesignator=R24 NewDesignator=R16
+Change Component Designator: OldDesignator=R25 NewDesignator=R17
+Change Component Designator: OldDesignator=R26 NewDesignator=R18
+Change Component Designator: OldDesignator=R27 NewDesignator=R19
+Change Component Designator: OldDesignator=R28 NewDesignator=R20
+Change Component Designator: OldDesignator=R29 NewDesignator=R21
+Change Component Designator: OldDesignator=R30 NewDesignator=R22
+Change Component Designator: OldDesignator=T5 NewDesignator=T4
+Change Component Designator: OldDesignator=T7 NewDesignator=T5
+Change Component Designator: OldDesignator=T8 NewDesignator=T6
+Added Component: Designator=J2(JP1X6M-P2.54-TH)
+Added Pin To Net: NetName=VCC5V Pin=J2-1
+Added Pin To Net: NetName=GND Pin=J2-2
+Added Pin To Net: NetName=#EN Pin=J2-3
+Added Pin To Net: NetName=U0RX Pin=J2-4
+Added Pin To Net: NetName=U0TX Pin=J2-5
+Added Pin To Net: NetName=IO0 Pin=J2-6
+Added Pin To Net: NetName=IO32 Pin=R11-1
+Added Pin To Net: NetName=IO33 Pin=R12-1
+Change Net Name : Old Net Name=NetBOM3_1 New Net Name=NetBOM2_1
+Change Net Name : Old Net Name=NetLB4_1 New Net Name=NetLB2_1
+Change Net Name : Old Net Name=NetLB4_2 New Net Name=NetLB2_2
+Change Net Name : Old Net Name=NetR19_2 New Net Name=NetR12_2
+Change Net Name : Old Net Name=NetR27_2 New Net Name=NetR19_2
+Change Net Name : Old Net Name=NetR28_2 New Net Name=NetR20_2
+Added Pin To Net: NetName=NetR19_1 Pin=R19-1
+Added Pin To Net: NetName=NetR19_1 Pin=R20-1
+Added Net: Name=NetR19_1
+Added Member To Class: ClassName=U_CPU Member=Component J2 JP1X6-P2.54-TH
+Added Member To Class: ClassName=U_OUTPUT Member=Component Q1 IRLML6402
+Added Member To Class: ClassName=U_OUTPUT Member=Component Q2 IRLML6402
+Added Member To Class: ClassName=U_CPU Member=Component R2 1k
+Added Member To Class: ClassName=U_CPU Member=Component R3 10k
+Added Member To Class: ClassName=U_CPU Member=Component R5 Res1
+Added Member To Class: ClassName=U_CPU Member=Component R6 Res1
+Added Member To Class: ClassName=U_OUTPUT Member=Component R8 1K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R9 10K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R12 1K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R14 10K
+Added Member To Class: ClassName=U_OUTPUT Member=Component R16 3K3
+Added Member To Class: ClassName=U_CPU Member=Component S1 SW-PB
+Added Member To Class: ClassName=U_CPU Member=Component T2 C1815
+Added Member To Class: ClassName=U_OUTPUT Member=Component T3 C1815
+Added Member To Class: ClassName=U_OUTPUT Member=Component T5 C1815
+Added Member To Class: ClassName=U_OUTPUT Member=Component T6 C1815
+Added Member To Class: ClassName=U_CPU Member=Component U4 CH340G-SM

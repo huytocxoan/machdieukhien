@@ -1,0 +1,230 @@
+Removed Pin From Net: NetName=GND Pin=BOM5-2
+Removed Pin From Net: NetName=GND Pin=BOM6-2
+Removed Pin From Net: NetName=GND Pin=FAN-2
+Removed Pin From Net: NetName=GND Pin=LIGHT-2
+Removed Pin From Net: NetName=NetLB1_1 Pin=Q2-1
+Removed Pin From Net: NetName=VCC5V Pin=Q2-2
+Removed Pin From Net: NetName=NetBOM1_1 Pin=Q2-3
+Removed Pin From Net: NetName=VCC5V Pin=Q3-2
+Removed Pin From Net: NetName=VCC5V Pin=Q8-2
+Removed Pin From Net: NetName=NetLB1_1 Pin=R7-1
+Removed Pin From Net: NetName=VCC5V Pin=R7-2
+Removed Pin From Net: NetName=VCC5V Pin=R8-1
+Removed Pin From Net: NetName=NetLB1_2 Pin=R8-2
+Removed Pin From Net: NetName=VCC5V Pin=R14-2
+Removed Pin From Net: NetName=VCC5V Pin=R15-1
+Removed Pin From Net: NetName=IO26 Pin=R16-1
+Removed Pin From Net: NetName=GND Pin=R17-1
+Removed Pin From Net: NetName=VCC5V Pin=R19-2
+Removed Pin From Net: NetName=VCC5V Pin=R21-1
+Removed Pin From Net: NetName=IO21 Pin=R23-1
+Removed Pin From Net: NetName=GND Pin=R25-1
+Removed Pin From Net: NetName=VCC12V Pin=R27-1
+Removed Pin From Net: NetName=IO27 Pin=R28-1
+Removed Pin From Net: NetName=NetR28_2 Pin=R29-2
+Removed Pin From Net: NetName=VCC5V Pin=R31-2
+Removed Pin From Net: NetName=VCC5V Pin=R33-1
+Removed Pin From Net: NetName=IO25 Pin=R35-1
+Removed Pin From Net: NetName=GND Pin=R37-1
+Removed Pin From Net: NetName=NetR11_2 Pin=T2-1
+Removed Pin From Net: NetName=GND Pin=T2-2
+Removed Pin From Net: NetName=NetLB1_1 Pin=T2-3
+Removed Pin From Net: NetName=GND Pin=T5-2
+Removed Pin From Net: NetName=NetR28_2 Pin=T6-1
+Removed Pin From Net: NetName=GND Pin=T6-2
+Removed Pin From Net: NetName=VCC3V3 Pin=U2-4
+Removed Pin From Net: NetName=GND Pin=U3-39_1
+Removed Pin From Net: NetName=GND Pin=U3-39_2
+Removed Pin From Net: NetName=GND Pin=U3-39_3
+Removed Pin From Net: NetName=GND Pin=U3-39_4
+Removed Pin From Net: NetName=GND Pin=U3-39_5
+Removed Pin From Net: NetName=GND Pin=U3-39_6
+Removed Pin From Net: NetName=GND Pin=U3-39_7
+Removed Pin From Net: NetName=GND Pin=U3-39_8
+Removed Pin From Net: NetName=GND Pin=U3-39_9
+Removed Pin From Net: NetName=GND Pin=U3-39_10
+Removed Pin From Net: NetName=GND Pin=U3-39_11
+Removed Pin From Net: NetName=GND Pin=U3-39_12
+Removed Pin From Net: NetName=GND Pin=U3-39_13
+Removed Pin From Net: NetName=GND Pin=U3-39_14
+Removed Pin From Net: NetName=GND Pin=U3-39_15
+Removed Pin From Net: NetName=GND Pin=U3-39_16
+Removed Pin From Net: NetName=GND Pin=U3-39_17
+Removed Pin From Net: NetName=GND Pin=U3-39_18
+Removed Pin From Net: NetName=GND Pin=U3-39_19
+Removed Pin From Net: NetName=GND Pin=U3-39_20
+Removed Pin From Net: NetName=GND Pin=U3-39_21
+Removed Member From Class: ClassName=U_OUTPUT Member=BOM5
+Removed Member From Class: ClassName=U_OUTPUT Member=BOM6
+Removed Member From Class: ClassName=U_OUTPUT Member=FAN
+Removed Member From Class: ClassName=U_OUTPUT Member=LB5
+Removed Member From Class: ClassName=U_OUTPUT Member=LB6
+Removed Member From Class: ClassName=U_OUTPUT Member=LF
+Removed Member From Class: ClassName=U_OUTPUT Member=LIGHT
+Removed Member From Class: ClassName=U_OUTPUT Member=LL
+Removed Member From Class: ClassName=U_OUTPUT Member=Q7
+Removed Member From Class: ClassName=U_OUTPUT Member=Q8
+Removed Member From Class: ClassName=U_OUTPUT Member=R18
+Removed Member From Class: ClassName=U_OUTPUT Member=R31
+Removed Member From Class: ClassName=U_OUTPUT Member=R32
+Removed Member From Class: ClassName=U_OUTPUT Member=R33
+Removed Member From Class: ClassName=U_OUTPUT Member=R34
+Removed Member From Class: ClassName=U_OUTPUT Member=R35
+Removed Member From Class: ClassName=U_OUTPUT Member=R36
+Removed Member From Class: ClassName=U_OUTPUT Member=R37
+Removed Member From Class: ClassName=U_CPU Member=R38
+Removed Member From Class: ClassName=U_OUTPUT Member=T2
+Removed Member From Class: ClassName=U_OUTPUT Member=T6
+Change Component Comment : Designator=R7 Old Comment=10K New Comment=1K
+Change Component Designator: OldDesignator=BOM2 NewDesignator=BOM3
+Change Component Designator: OldDesignator=BOM3 NewDesignator=BOM2
+Change Component Designator: OldDesignator=LB2 NewDesignator=LB4
+Change Component Designator: OldDesignator=LB3 NewDesignator=LB2
+Change Component Designator: OldDesignator=LB4 NewDesignator=LB3
+Change Component Designator: OldDesignator=Q1 NewDesignator=Q4
+Change Component Designator: OldDesignator=Q4 NewDesignator=Q3
+Change Component Designator: OldDesignator=Q7 NewDesignator=Q2
+Change Component Designator: OldDesignator=R2 NewDesignator=R3
+Change Component Designator: OldDesignator=R3 NewDesignator=R5
+Change Component Designator: OldDesignator=R5 NewDesignator=R6
+Change Component Designator: OldDesignator=R6 NewDesignator=R18
+Change Component Designator: OldDesignator=R9 NewDesignator=R15
+Change Component Designator: OldDesignator=R10 NewDesignator=R20
+Change Component Designator: OldDesignator=R12 NewDesignator=R22
+Change Component Designator: OldDesignator=R18 NewDesignator=R17
+Change Component Designator: OldDesignator=R20 NewDesignator=R16
+Change Component Designator: OldDesignator=R22 NewDesignator=R19
+Change Component Designator: OldDesignator=R24 NewDesignator=R21
+Change Component Designator: OldDesignator=R30 NewDesignator=R10
+Change Component Designator: OldDesignator=R32 NewDesignator=R8
+Change Component Designator: OldDesignator=R34 NewDesignator=R12
+Change Component Designator: OldDesignator=R36 NewDesignator=R14
+Change Component Designator: OldDesignator=R38 NewDesignator=R2
+Change Component Designator: OldDesignator=S2 NewDesignator=S1
+Change Component Designator: OldDesignator=T1 NewDesignator=T6
+Change Component Designator: OldDesignator=T4 NewDesignator=T5
+Change Component Designator: OldDesignator=T7 NewDesignator=T4
+Change Component Designator: OldDesignator=T9 NewDesignator=T1
+Change Component Designator: OldDesignator=T10 NewDesignator=T2
+Change Component Designator: OldDesignator=U4 NewDesignator=U5
+Change Component Designator: OldDesignator=U5 NewDesignator=U4
+Added Component: Designator=FAN1(XH1X2M-P2.54-TH)
+Added Component: Designator=J2(JP1X6M-P2.54-TH)
+Added Component: Designator=LF1(HDR1X2 - Female)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Component: Designator=LIGHT1(XH1X2M-P2.54-TH)
+Added Component: Designator=LL1(HDR1X2 - Female)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Component: Designator=Q1(SOT-23)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Manufacturer Link"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.irf.com/"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://www.irf.com/product-info/datasheets/data/irf9540.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatasheetVersion"; Value = "PD-9.421C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Note"; Value = "Pin 2 is electrically connected to pin 4."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "TO, Thru-Hole, Vertical, Heatsink Mounted; 3 In-Line Leads; Pitch 2.54 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "TO-220AB"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageVersion"; Value = "Feb-1997"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Component: Designator=R9(Tro SMD 0805)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "AXIAL-0.4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0603"; VariantName = "[No Variations]"
+Added Component: Designator=R24(Tro SMD 0805)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "AXIAL-0.4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0603"; VariantName = "[No Variations]"
+Added Component: Designator=R30(Tro SMD 0805)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "AXIAL-0.4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0603"; VariantName = "[No Variations]"
+Added Component: Designator=T7(SOT-23)
+Added Pin To Net: NetName=GND Pin=FAN1-2
+Added Pin To Net: NetName=VCC5V Pin=J2-1
+Added Pin To Net: NetName=GND Pin=J2-2
+Added Pin To Net: NetName=#EN Pin=J2-3
+Added Pin To Net: NetName=U0RX Pin=J2-4
+Added Pin To Net: NetName=U0TX Pin=J2-5
+Added Pin To Net: NetName=IO0 Pin=J2-6
+Added Pin To Net: NetName=GND Pin=LIGHT1-2
+Added Pin To Net: NetName=NetLB1_1 Pin=Q1-1
+Added Pin To Net: NetName=VCC5V Pin=Q1-2
+Added Pin To Net: NetName=NetBOM1_1 Pin=Q1-3
+Added Pin To Net: NetName=VCC5V Pin=R7-1
+Added Pin To Net: NetName=NetLB1_2 Pin=R7-2
+Added Pin To Net: NetName=NetLB1_1 Pin=R9-1
+Added Pin To Net: NetName=VCC5V Pin=R9-2
+Added Pin To Net: NetName=VCC5V Pin=R23-1
+Added Pin To Net: NetName=VCC12V Pin=R24-1
+Added Pin To Net: NetName=VCC5V Pin=R25-2
+Added Pin To Net: NetName=IO21 Pin=R27-1
+Added Pin To Net: NetName=IO25 Pin=R28-1
+Added Pin To Net: NetName=GND Pin=R30-1
+Added Pin To Net: NetName=NetR28_2 Pin=R30-2
+Added Pin To Net: NetName=NetR11_2 Pin=T3-1
+Added Pin To Net: NetName=NetLB1_1 Pin=T3-3
+Added Pin To Net: NetName=GND Pin=T7-2
+Added Pin To Net: NetName=NetR28_2 Pin=T8-1
+Change Net Name : Old Net Name=NetBOM2_1 New Net Name=NetBOM3_1
+Change Net Name : Old Net Name=NetBOM3_1 New Net Name=NetBOM2_1
+Change Net Name : Old Net Name=NetLB2_1 New Net Name=NetLB4_1
+Change Net Name : Old Net Name=NetLB2_2 New Net Name=NetLB4_2
+Change Net Name : Old Net Name=NetLB3_1 New Net Name=NetLB2_1
+Change Net Name : Old Net Name=NetLB3_2 New Net Name=NetLB2_2
+Change Net Name : Old Net Name=NetLB4_1 New Net Name=NetLB3_1
+Change Net Name : Old Net Name=NetLB4_2 New Net Name=NetLB3_2
+Change Net Name : Old Net Name=NetR2_1 New Net Name=NetR3_1
+Change Net Name : Old Net Name=NetR5_1 New Net Name=NetR6_1
+Change Net Name : Old Net Name=NetR10_2 New Net Name=NetR20_2
+Change Net Name : Old Net Name=NetR22_2 New Net Name=NetR19_2
+Change Net Name : Old Net Name=NetR34_2 New Net Name=NetR12_2
+Change Net Name : Old Net Name=NetU5_5 New Net Name=NetU4_5
+Change Net Name : Old Net Name=NetU5_6 New Net Name=NetU4_6
+Added Pin To Net: NetName=NetFAN1_1 Pin=FAN1-1
+Added Pin To Net: NetName=NetFAN1_1 Pin=Q5-3
+Added Net: Name=NetFAN1_1
+Added Pin To Net: NetName=NetLF1_1 Pin=LF1-1
+Added Pin To Net: NetName=NetLF1_1 Pin=Q5-1
+Added Pin To Net: NetName=NetLF1_1 Pin=R25-1
+Added Pin To Net: NetName=NetLF1_1 Pin=T7-3
+Added Net: Name=NetLF1_1
+Added Pin To Net: NetName=NetLF1_2 Pin=LF1-2
+Added Pin To Net: NetName=NetLF1_2 Pin=R23-2
+Added Net: Name=NetLF1_2
+Added Pin To Net: NetName=NetLIGHT1_1 Pin=LIGHT1-1
+Added Pin To Net: NetName=NetLIGHT1_1 Pin=Q6-3
+Added Net: Name=NetLIGHT1_1
+Added Pin To Net: NetName=NetLL1_1 Pin=LL1-1
+Added Pin To Net: NetName=NetLL1_1 Pin=Q6-1
+Added Pin To Net: NetName=NetLL1_1 Pin=R26-1
+Added Pin To Net: NetName=NetLL1_1 Pin=T8-3
+Added Net: Name=NetLL1_1
+Added Pin To Net: NetName=NetLL1_2 Pin=LL1-2
+Added Pin To Net: NetName=NetLL1_2 Pin=R24-2
+Added Net: Name=NetLL1_2
+Added Pin To Net: NetName=NetR27_2 Pin=R27-2
+Added Pin To Net: NetName=NetR27_2 Pin=R29-2
+Added Pin To Net: NetName=NetR27_2 Pin=T7-1
+Added Net: Name=NetR27_2
+Added Member To Class: ClassName=U_OUTPUT Member=Component FAN1 XH1X2-P2.54-TH
+Added Member To Class: ClassName=U_CPU Member=Component J2 JP1X6-P2.54-TH
+Added Member To Class: ClassName=U_OUTPUT Member=Component LF1 Header 2
+Added Member To Class: ClassName=U_OUTPUT Member=Component LIGHT1 XH1X2-P2.54-TH
+Added Member To Class: ClassName=U_OUTPUT Member=Component LL1 Header 2
+Added Member To Class: ClassName=U_CPU Member=Component R6 Res1

@@ -1,0 +1,15 @@
+Removed Pin From Net: NetName=GND Pin=J1-2
+Removed Pin From Net: NetName=RTS Pin=U5-13
+Removed Pin From Net: NetName=DTR Pin=U5-14
+Change Component Footprint: Designator=J1 Old Footprint=DC-043 New Footprint=CUI_PJ-102BH
+Change Component Comment : Designator=J1 Old Comment=DC-043 New Comment=PJ-102BH
+Change component parameters: Designator = "J1" ("J1"); Footprint = "DC-043"; UniqueID = "\CEZEAYBJ\LXCOUIEF" ("\CEZEAYBJ\LXCOUIEF")
+Change component parameters (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/PJ-102BH/Same+Sky/view-part/?ref=eda"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = "Same Sky"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "PJ-102BH"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/PJ-102BH/Same+Sky/view-part/?ref=snap"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=J1-3
+Added Pin To Net: NetName=DTR Pin=U5-13
+Added Pin To Net: NetName=RTS Pin=U5-14
